@@ -32,8 +32,9 @@ const Header = () => {
             </div>
           </div>
           <div className="tag-cmp app__flex">
-            <p className="p-text">Data Analyst</p>
-            <p className="p-text">BI Developer</p>
+            <p className="p-text">Senior Data Management Lead</p>
+            <p className="p-text">Data Protection Officer</p>
+            <p className="p-text">MEAL Officer</p>
           </div>
         </div>
       </motion.div>
