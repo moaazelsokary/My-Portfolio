@@ -11,7 +11,8 @@ export default{
         {
             name:'description',
             title:'Description',
-            type:'string'
+            type:'text',
+            rows: 10,
         },
         {
             name:'company',

@@ -15,7 +15,8 @@ export default {
             {
                 name:'desc',
                 title:'Desc',
-                type:'string'
+                type:'text',
+                rows: 6,
             }
     ]
 }
